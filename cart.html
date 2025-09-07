@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pizzeria — Cart</title>
+    <link rel="icon" href="icons.png">
+    <link rel="stylesheet" href="pizza.css">
+    <script src="pizza.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="pizza.html#home">🍕 Pizzeria</a>
+        <ul class="nav-links">
+          <li><a href="pizza.html#menu">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="pizza.html#about">About</a></li>
+          <li><a href="pizza.html#contact">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">🌙</button>
+          <a class="cart-button" href="checkout.html">Checkout</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="section" style="margin-top:24px">
+      <h2>Your Cart</h2>
+      <p id="cartEmpty" style="margin-top:6px; color: var(--muted); display:none">Your cart is empty. <a href="pizza.html#menu">Browse the menu</a>.</p>
+      <div id="cartPageItems" class="cart-lines" style="margin-top:12px"></div>
+      <div class="cart-summary" style="margin-top:16px">
+        <div class="row"><span>Subtotal</span><span id="cartPageSubtotal">$0.00</span></div>
+        <div class="row total"><span>Total</span><span id="cartPageTotal">$0.00</span></div>
+        <button id="cartPageCheckout" class="button primary" style="margin-top:10px">Proceed to checkout</button>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Pizzeria.</p>
+    </footer>
+  </body>
+  </html>
+
+

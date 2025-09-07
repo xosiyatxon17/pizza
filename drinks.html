@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pizzeria — Drinks</title>
+    <link rel="icon" href="icons.png">
+    <link rel="stylesheet" href="pizza.css">
+    <script src="pizza.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="pizza.html#home">🍕 Pizzeria</a>
+        <ul class="nav-links">
+          <li><a href="pizza.html#menu">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="pizza.html#about">About</a></li>
+          <li><a href="pizza.html#contact">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">🌙</button>
+          <a id="cartButton" class="cart-button" aria-label="Open cart">Cart <span id="cartCount">0</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="section" style="margin-top:24px">
+      <div class="section-header">
+        <h2>Drinks</h2>
+      </div>
+      <div class="grid">
+        <article class="pizza-card" data-category="drink" data-name="Cola" data-price="2.90">
+          <img class="card-image" alt="Cola" src="https://images.unsplash.com/photo-1541976076758-347942db1971?q=80&w=1200&auto=format&fit=crop">
+          <div class="title-row">
+            <h3>Cola</h3>
+          </div>
+          <p>Classic cola served chilled.</p>
+          <div class="tags">
+            <span>330 ml</span>
+          </div>
+          <div class="bottom">
+            <strong>$2.90</strong>
+            <button class="order-button">ADD</button>
+          </div>
+        </article>
+
+        <article class="pizza-card" data-category="drink" data-name="Sparkling Water" data-price="2.50">
+          <img class="card-image" alt="Sparkling water" src="https://images.unsplash.com/photo-1588628566587-dbd1762ffb7c?q=80&w=1200&auto=format&fit=crop">
+          <div class="title-row">
+            <h3>Sparkling Water</h3>
+          </div>
+          <p>Crisp and refreshing bubbles.</p>
+          <div class="tags">
+            <span>500 ml</span>
+          </div>
+          <div class="bottom">
+            <strong>$2.50</strong>
+            <button class="order-button">ADD</button>
+          </div>
+        </article>
+
+        <article class="pizza-card" data-category="drink" data-name="Lemonade" data-price="3.20">
+          <img class="card-image" alt="Lemonade" src="https://images.unsplash.com/photo-1556679343-c7306c8d7f96?q=80&w=1200&auto=format&fit=crop">
+          <div class="title-row">
+            <h3>House Lemonade</h3>
+          </div>
+          <p>Fresh lemons, lightly sweetened.</p>
+          <div class="tags">
+            <span>400 ml</span>
+          </div>
+          <div class="bottom">
+            <strong>$3.20</strong>
+            <button class="order-button">ADD</button>
+          </div>
+        </article>
+
+        <article class="pizza-card" data-category="drink" data-name="Iced Tea" data-price="3.00">
+          <img class="card-image" alt="Iced tea" src="https://images.unsplash.com/photo-1525385133512-2f3bdd039054?q=80&w=1200&auto=format&fit=crop">
+          <div class="title-row">
+            <h3>Iced Tea</h3>
+          </div>
+          <p>Black tea with a hint of peach.</p>
+          <div class="tags">
+            <span>400 ml</span>
+          </div>
+          <div class="bottom">
+            <strong>$3.00</strong>
+            <button class="order-button">ADD</button>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="cart-header">
+        <h3 id="cart-title">Your Order</h3>
+        <button id="closeCart" class="icon-button" aria-label="Close cart">✕</button>
+      </div>
+      <ul id="cartItems" class="cart-items"></ul>
+      <div class="cart-footer">
+        <div class="subtotal">Subtotal: <strong id="cartSubtotal">$0.00</strong></div>
+        <button class="button primary" id="checkoutButton">Checkout</button>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Pizzeria.</p>
+    </footer>
+  </body>
+  </html>
+
+

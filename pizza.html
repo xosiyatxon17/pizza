@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pizzeria — Craft Pizza Menu</title>
+    <meta name="description" content="Hand-tossed, wood-fired craft pizzas. Explore our menu, read reviews, and order your favorite pie.">
+    <meta property="og:title" content="Pizzeria — Craft Pizza Menu">
+    <meta property="og:description" content="Hand-tossed, wood-fired craft pizzas. Explore our menu, read reviews, and order your favorite pie.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="icons.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pizza.css">
+    <script src="pizza.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="pizza.html#home" aria-label="Pizzeria home">🍕 Pizzeria</a>
+        <ul class="nav-links">
+          <li><a href="pizza.html#menu">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">🌙</button>
+          <button id="cartButton" class="cart-button" aria-label="Open cart">
+            Cart <span id="cartCount" aria-live="polite">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title">Wood‑Fired Craft Pizza</h1>
+          <p>Fresh dough daily, premium toppings, and a perfect char. Simple, honest, delicious.</p>
+          <div class="hero-ctas">
+            <a class="button primary" href="#menu">View Menu</a>
+            <a class="button" href="#contact">Book a Table</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <img src="pizza.jpg" alt="" />
+        </div>
+      </section>
+
+      <section id="menu" class="section" aria-labelledby="menu-title">
+        <div class="section-header">
+          <h2 id="menu-title">Our Menu</h2>
+          <div class="filters" role="tablist" aria-label="Filter menu">
+            <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="chip" data-filter="meat" role="tab">Meat</button>
+            <button class="chip" data-filter="chicken" role="tab">Chicken</button>
+            <button class="chip" data-filter="veggie" role="tab">Veggie</button>
+            <a class="button" href="drinks.html">View Drinks</a>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="pizza-card" data-category="meat" data-name="Pepperoni" data-price="23.90">
+            <img src="pizza.jpg" alt="Pepperoni pizza" class="card-image">
+            <div class="title-row">
+              <h3>Pepperoni Pizza</h3>
+              <img src="icons.png" class="icon" alt="popular">
+            </div>
+            <p>Premium pepperoni and real mozzarella on our original hand‑tossed crust.</p>
+            <div class="tags">
+              <span>265 Cal</span>
+              <span>53.8 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$23.90</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="veggie" data-name="Margherita" data-price="13.90">
+            <img src="pizza 2.jpg" alt="Margherita pizza" class="card-image">
+            <div class="title-row">
+              <h3>Margherita</h3>
+              <img src="icons.png" class="icon" alt="chef's choice">
+            </div>
+            <p>San Marzano tomatoes, fresh mozzarella, basil, and a drizzle of olive oil.</p>
+            <div class="tags">
+              <span>210 Cal</span>
+              <span>45.2 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$13.90</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="chicken" data-name="Buffalo Chicken" data-price="21.90">
+            <img src="https://sugarspunrun.com/wp-content/uploads/2024/04/buffalo-chicken-pizza-1-of-1.jpg" alt="Buffalo chicken pizza" class="card-image">
+            <div class="title-row">
+              <h3>Buffalo Chicken</h3>
+              <img src="icons.png" class="icon" alt="spicy">
+            </div>
+            <p>Grilled chicken, buffalo sauce, red onions, and a cool ranch finish.</p>
+            <div class="tags">
+              <span>285 Cal</span>
+              <span>43.3 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$21.90</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="meat" data-name="BBQ Beef" data-price="19.50">
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?q=80&w=1200&auto=format&fit=crop" alt="BBQ beef pizza" class="card-image">
+            <div class="title-row">
+              <h3>BBQ Beef</h3>
+              <img src="icons.png" class="icon" alt="popular">
+            </div>
+            <p>Smoky BBQ beef, caramelized onions, and cheddar blend.</p>
+            <div class="tags">
+              <span>320 Cal</span>
+              <span>52.0 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$19.50</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="veggie" data-name="Four Cheese" data-price="17.90">
+            <img src="https://images.unsplash.com/photo-1542280756-74b2f55e73e9?q=80&w=1200&auto=format&fit=crop" alt="Four cheese pizza" class="card-image">
+            <div class="title-row">
+              <h3>Four Cheese</h3>
+              <img src="icons.png" class="icon" alt="chef's choice">
+            </div>
+            <p>Rich blend of mozzarella, gorgonzola, fontina, and parmesan.</p>
+            <div class="tags">
+              <span>275 Cal</span>
+              <span>44.0 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$17.90</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="chicken" data-name="Pesto Chicken" data-price="18.40">
+            <img src="https://images.unsplash.com/photo-1548365328-9f547fb095e8?q=80&w=1200&auto=format&fit=crop" alt="Pesto chicken pizza" class="card-image">
+            <div class="title-row">
+              <h3>Pesto Chicken</h3>
+              <img src="icons.png" class="icon" alt="new">
+            </div>
+            <p>House pesto base, grilled chicken, cherry tomatoes, and arugula.</p>
+            <div class="tags">
+              <span>255 Cal</span>
+              <span>46.5 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$18.40</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="veggie" data-name="Funghi" data-price="16.20">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop" alt="Mushroom pizza" class="card-image">
+            <div class="title-row">
+              <h3>Funghi</h3>
+              <img src="icons.png" class="icon" alt="vegetarian">
+            </div>
+            <p>Mixed mushrooms, garlic butter, fresh thyme, and pecorino.</p>
+            <div class="tags">
+              <span>230 Cal</span>
+              <span>42.6 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$16.20</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="meat" data-name="Hawaiian" data-price="18.00">
+            <img src="https://images.unsplash.com/photo-1514511547117-f9c2d3f1e63c?q=80&w=1200&auto=format&fit=crop" alt="Hawaiian pizza" class="card-image">
+            <div class="title-row">
+              <h3>Hawaiian</h3>
+              <img src="icons.png" class="icon" alt="classic">
+            </div>
+            <p>Smoked ham, pineapple, and a touch of chili flakes.</p>
+            <div class="tags">
+              <span>260 Cal</span>
+              <span>47.0 °C</span>
+            </div>
+            <div class="bottom">
+              <strong>$18.00</strong>
+              <button class="order-button">ORDER</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section two-column" aria-labelledby="about-title">
+        <div class="section-media">
+          <img src="pizza.jpg" alt="Wood‑fired oven with pizza" />
+        </div>
+        <div class="section-content">
+          <h2 id="about-title">About Our Oven</h2>
+          <p>Our dough ferments for 48 hours, our oven roars at 480°C, and every pizza is finished with a brush of basil oil. We source locally and bake with patience.</p>
+          <ul class="bullets">
+            <li>Stone‑hearth wood‑fired oven</li>
+            <li>Fresh, local ingredients daily</li>
+            <li>Crafted by award‑winning pizzaiolos</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section" aria-labelledby="testimonials-title">
+        <h2 id="testimonials-title">What People Say</h2>
+        <div class="quotes">
+          <blockquote>“Best crust in town — blistered and airy. Unreal.” <cite>— Jamie L.</cite></blockquote>
+          <blockquote>“Simple menu, perfect execution. The Margherita sings.” <cite>— Priya S.</cite></blockquote>
+          <blockquote>“Buffalo Chicken is my weekly ritual. Addictive.” <cite>— Marco D.</cite></blockquote>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Get In Touch</h2>
+        <form class="contact-form" action="#" method="post" onsubmit="return false;">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="I would like to reserve a table..." required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="cart-header">
+        <h3 id="cart-title">Your Order</h3>
+        <button id="closeCart" class="icon-button" aria-label="Close cart">✕</button>
+      </div>
+      <ul id="cartItems" class="cart-items"></ul>
+      <div class="cart-footer">
+        <div class="subtotal">Subtotal: <strong id="cartSubtotal">$0.00</strong></div>
+        <button class="button primary" id="checkoutButton">Checkout</button>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Pizzeria. Crafted with ❤️ for your portfolio.</p>
+    </footer>
+  </body>
+</html>

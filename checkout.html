@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pizzeria — Checkout</title>
+    <link rel="icon" href="icons.png">
+    <link rel="stylesheet" href="pizza.css">
+    <script src="pizza.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="pizza.html#home">🍕 Pizzeria</a>
+        <ul class="nav-links">
+          <li><a href="pizza.html#menu">Menu</a></li>
+          <li><a href="drinks.html">Drinks</a></li>
+          <li><a href="pizza.html#about">About</a></li>
+          <li><a href="pizza.html#contact">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">🌙</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="section" style="margin-top:24px; display:grid; gap:16px">
+      <h2>Checkout</h2>
+      <div class="two-column">
+        <form id="checkoutForm" class="contact-form" method="post">
+          <h3>Billing details</h3>
+          <label>
+            Full name
+            <input name="name" type="text" required placeholder="Alex Johnson">
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required placeholder="alex@example.com">
+          </label>
+          <label>
+            Address
+            <input name="address" type="text" required placeholder="123 Main St">
+          </label>
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px">
+            <label>
+              City
+              <input name="city" type="text" required placeholder="San Francisco">
+            </label>
+            <label>
+              Postcode
+              <input name="postcode" type="text" required placeholder="94103">
+            </label>
+          </div>
+          <h3>Payment</h3>
+          <label>
+            Card number
+            <input inputmode="numeric" pattern="[0-9 ]{12,23}" placeholder="4242 4242 4242 4242" required>
+          </label>
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px">
+            <label>
+              Expiry
+              <input inputmode="numeric" placeholder="10/30" required>
+            </label>
+            <label>
+              CVC
+              <input inputmode="numeric" placeholder="123" required>
+            </label>
+          </div>
+          <button class="button primary" type="submit">Pay now</button>
+        </form>
+        <aside class="cart-summary">
+          <h3>Order summary</h3>
+          <ul id="checkoutSummary" class="cart-items"></ul>
+          <div class="row"><span>Subtotal</span><span id="checkoutSubtotal">$0.00</span></div>
+          <div class="row total"><span>Total</span><span id="checkoutTotal">$0.00</span></div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Pizzeria.</p>
+    </footer>
+  </body>
+  </html>
+
+
